@@ -1,6 +1,13 @@
-# Grizwick SEO Spider
+# Grizwick AEO Spider
 
-Downloads for Grizwick, the free desktop SEO crawler from [GrackerAI](https://gracker.ai/grizwick).
+Downloads for Grizwick AEO Spider, the free desktop AEO and SEO crawler from [GrackerAI](https://gracker.ai/grizwick).
+
+Grizwick crawls a website from your own computer and shows two things:
+
+- **AEO audit**: whether AI assistants such as ChatGPT, Claude, Perplexity and Google's AI answers can reach, read and quote each page. It checks AI crawler access in robots.txt, llms.txt, JavaScript-only content, question-and-answer structure, authors, dates and structured data.
+- **SEO audit**: broken links, redirects, titles, canonicals, hreflang, structured data, page speed and hundreds of other checks.
+
+Every problem comes with a plain-English fix. Your crawl data stays on your computer.
 
 The source code is not in this repository. This repository only hosts the release files.
 
@@ -24,5 +31,6 @@ Grizwick is free. Create a GrackerAI account, then sign in from the app or paste
 
 - Install guide: <https://gracker.ai/docs/grizwick/start/download-and-install/>
 - Activation: <https://gracker.ai/docs/grizwick/start/activate/>
+- Run an AEO audit: <https://gracker.ai/docs/grizwick/guides/aeo-audit/>
 - All docs: <https://gracker.ai/docs/grizwick/>
 - Support: support@gracker.ai
