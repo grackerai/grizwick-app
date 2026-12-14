@@ -1,6 +1,6 @@
 # Grizwick AEO Spider
 
-Downloads for Grizwick AEO Spider, the free desktop AEO and SEO crawler from [GrackerAI](https://gracker.ai/grizwick).
+Downloads for Grizwick AEO Spider, the desktop AEO and SEO crawler from [GrackerAI](https://gracker.ai/grizwick).
 
 Grizwick crawls a website from your own computer and shows two things:
 
@@ -25,7 +25,7 @@ Each release also has a portable Windows zip, command-line archives for servers 
 
 ## Activate
 
-Grizwick is free. Create a GrackerAI account, then sign in from the app or paste your key. Get your key at <https://portal.gracker.ai/v2/grizwick>.
+Grizwick is a one-time purchase. Buy it with your GrackerAI account at <https://portal.gracker.ai/v2/grizwick>, then sign in from the app or paste your key.
 
 ## Help
 
